@@ -113,7 +113,7 @@ docker-compose down
 - Ensure Kafka is running before running producer/consumer.
 - Topic `orders` is auto-created with 4 partitions by default.
 - Custom partitioner logic: `USA` → last partition; others → hash % (numPartitions - 1).
-
+https://www.notion.so/Custom-partition-2ccd0fdb852b80dd82f4eba7febc5ae1
 ## Troubleshooting
 
 - **ClassNotFoundException**: Ensure classpath includes `target/classes` and `target/dependency/*`.
