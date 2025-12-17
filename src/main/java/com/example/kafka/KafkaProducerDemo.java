@@ -1,3 +1,4 @@
+package com.example.kafka;
 
 import org.apache.kafka.clients.producer.*;
 import org.apache.kafka.common.serialization.StringSerializer;
@@ -13,9 +14,9 @@ public class KafkaProducerDemo {
         props.put(ProducerConfig.KEY_SERIALIZER_CLASS_CONFIG, StringSerializer.class.getName());
         props.put(ProducerConfig.VALUE_SERIALIZER_CLASS_CONFIG, StringSerializer.class.getName());
 
-        // 🔑 Register Custom Partitioner
+        // 🔑 Register Custom Partitioner (fully-qualified class name)
         props.put(ProducerConfig.PARTITIONER_CLASS_CONFIG,
-                "CustomPartitioner");
+            "com.example.kafka.CustomPartitioner");
 
         Producer<String, String> producer = new KafkaProducer<>(props);
 

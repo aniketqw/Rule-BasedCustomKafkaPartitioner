@@ -1,2 +1,2 @@
-src/main/java/CustomPartitioner.class
-src/main/java/KafkaProducerDemo.class
+com/example/kafka/CustomPartitioner.class
+com/example/kafka/KafkaProducerDemo.class
